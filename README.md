@@ -1,1 +1,2 @@
-# my-ai-portfolio
+#NAME : M.NISHANTH
+#DEPARTMENT : ECE

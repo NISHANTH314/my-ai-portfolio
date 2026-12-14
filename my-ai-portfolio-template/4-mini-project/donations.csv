@@ -1,0 +1,151 @@
+donation_id,donor_ref,campaign,amount,donated_on,donor_type,first_time
+DON-0111,D-036,Environment,796,2024-01-06,Corporate,No
+DON-0066,D-075,Child Welfare,140,2024-01-13,Corporate,No
+DON-0003,D-070,Environment,551,2024-01-14,Individual,Yes
+DON-0027,D-010,Environment,1754,2024-01-31,Corporate,Yes
+DON-0142,D-004,Health,130,2024-02-02,Individual,Yes
+DON-0044,D-031,Health,8642,2024-02-20,Corporate,Yes
+DON-0002,D-005,Education,291,2024-02-24,Individual,Yes
+DON-0069,D-017,Women Empowerment,1193,2024-02-25,Individual,Yes
+DON-0118,D-069,Environment,7135,2024-03-14,Corporate,Yes
+DON-0072,D-070,Education,3837,2024-03-23,Individual,Yes
+DON-0144,D-066,Women Empowerment,323,2024-03-29,Individual,No
+DON-0050,D-066,Education,888,2024-03-31,Individual,No
+DON-0134,D-060,Child Welfare,718,2024-04-02,Individual,Yes
+DON-0057,D-031,Child Welfare,735,2024-04-04,Individual,Yes
+DON-0012,D-052,Relief,549,2024-04-06,Corporate,Yes
+DON-0139,D-059,Education,49135,2024-04-13,Corporate,No
+DON-0090,D-074,Relief,1061,2024-04-15,Corporate,No
+DON-0106,D-067,Relief,1375,2024-04-15,Individual,Yes
+DON-0091,D-062,Education,1783,2024-04-19,Corporate,Yes
+DON-0146,D-057,Education,1941,2024-05-14,Individual,Yes
+DON-0077,D-073,Education,6365,2024-05-21,Individual,No
+DON-0006,D-038,Child Welfare,1366,2024-05-22,Individual,Yes
+DON-0051,D-069,Child Welfare,1573,2024-05-23,Individual,No
+DON-0022,D-008,Health,9418,2024-05-25,Individual,Yes
+DON-0035,D-010,Education,46897,2024-05-30,Individual,Yes
+DON-0121,D-068,Environment,1259,2024-06-10,Individual,No
+DON-0071,D-049,Relief,1640,2024-06-16,Individual,No
+DON-0150,D-033,Relief,412,2024-06-23,Individual,Yes
+DON-0080,D-076,Relief,8978,2024-06-26,Individual,No
+DON-0104,D-037,Child Welfare,920,2024-06-29,Individual,No
+DON-0100,D-006,Environment,1604,2024-07-06,Individual,Yes
+DON-0149,D-030,Environment,794,2024-07-13,Individual,No
+DON-0136,D-070,Environment,8081,2024-07-21,Individual,No
+DON-0119,D-037,Health,38441,2024-07-24,Individual,No
+DON-0001,D-004,Child Welfare,663,2024-07-28,Individual,Yes
+DON-0045,D-043,Environment,1742,2024-08-09,Individual,No
+DON-0145,D-004,Education,1080,2024-08-09,Individual,No
+DON-0108,D-002,Women Empowerment,24726,2024-08-20,Individual,No
+DON-0073,D-026,Education,1372,2024-08-22,Corporate,Yes
+DON-0074,D-033,Relief,49797,2024-08-22,Individual,Yes
+DON-0048,D-052,Child Welfare,6393,2024-08-24,Individual,No
+DON-0060,D-067,Environment,6567,2024-09-05,Individual,No
+DON-0005,D-045,Women Empowerment,8612,2024-09-12,Individual,No
+DON-0018,D-073,Education,7996,2024-09-14,Individual,Yes
+DON-0088,D-025,Relief,565,2024-09-16,Corporate,No
+DON-0128,D-006,Relief,1715,2024-09-26,Individual,Yes
+DON-0116,D-057,Education,1177,2024-10-22,Corporate,No
+DON-0041,D-071,Child Welfare,975,2024-11-01,Individual,Yes
+DON-0064,D-041,Women Empowerment,265,2024-11-08,Individual,Yes
+DON-0038,D-018,Relief,9289,2024-11-14,Corporate,No
+DON-0036,D-017,Relief,1904,2024-11-19,Individual,No
+DON-0016,D-039,Child Welfare,1139,2024-11-26,Corporate,Yes
+DON-0008,D-046,Health,1472,2024-12-16,Individual,Yes
+DON-0101,D-074,Women Empowerment,142,2024-12-24,Corporate,No
+DON-0015,D-021,Environment,27262,2024-12-31,Individual,Yes
+DON-0054,D-039,Environment,1222,2025-03-06,Individual,No
+DON-0019,D-071,Health,642,2025-03-09,Individual,Yes
+DON-0070,D-018,Environment,472,2025-03-09,Individual,No
+DON-0055,D-078,Child Welfare,759,2025-03-13,Individual,No
+DON-0148,D-056,Education,7749,2025-03-16,Individual,No
+DON-0140,D-017,Women Empowerment,520,2025-03-18,Individual,Yes
+DON-0059,D-019,Child Welfare,2046,2025-03-24,Individual,Yes
+DON-0021,D-009,Relief,143,2025-03-27,Individual,Yes
+DON-0067,D-050,Environment,8124,2025-03-27,Individual,No
+DON-0097,D-076,Child Welfare,1746,2025-04-05,Individual,Yes
+DON-0046,D-061,Health,508,2025-04-11,Corporate,Yes
+DON-0096,D-037,Child Welfare,679,2025-04-23,Individual,No
+DON-0137,D-036,Education,1513,2025-04-28,Individual,No
+DON-0113,D-070,Environment,9642,2025-05-04,Individual,No
+DON-0107,D-017,Relief,997,2025-05-05,Individual,Yes
+DON-0083,D-025,Education,594,2025-05-07,Individual,No
+DON-0023,D-063,Health,1204,2025-05-12,Individual,No
+DON-0032,D-009,Women Empowerment,239,2025-05-19,Corporate,Yes
+DON-0062,D-071,Environment,1937,2025-05-21,Individual,No
+DON-0127,D-030,Women Empowerment,1742,2025-05-28,Individual,Yes
+DON-0141,D-019,Women Empowerment,19483,2025-05-28,Individual,Yes
+DON-0039,D-027,Child Welfare,802,2025-05-29,Individual,Yes
+DON-0122,D-031,Environment,1969,2025-06-04,Individual,No
+DON-0033,D-054,Child Welfare,1295,2025-06-18,Individual,Yes
+DON-0040,D-055,Relief,2030,2025-06-20,Individual,Yes
+DON-0132,D-002,Relief,1198,2025-06-20,Individual,No
+DON-0011,D-051,Child Welfare,1039,2025-06-22,Individual,No
+DON-0094,D-008,Women Empowerment,1615,2025-06-25,Individual,Yes
+DON-0082,D-028,Relief,1733,2025-07-19,Individual,Yes
+DON-0138,D-048,Women Empowerment,1946,2025-07-19,Individual,Yes
+DON-0047,D-025,Environment,14550,2025-07-25,Individual,No
+DON-0063,D-067,Environment,1383,2025-08-08,Individual,Yes
+DON-0098,D-019,Education,222,2025-08-14,Corporate,No
+DON-0147,D-075,Women Empowerment,34963,2025-08-26,Individual,No
+DON-0125,D-062,Education,585,2025-08-28,Corporate,No
+DON-0037,D-039,Women Empowerment,1752,2025-09-05,Individual,Yes
+DON-0034,D-041,Health,5243,2025-09-06,Individual,No
+DON-0076,D-026,Education,1312,2025-09-09,Corporate,Yes
+DON-0124,D-039,Child Welfare,968,2025-09-10,Corporate,Yes
+DON-0017,D-063,Education,9612,2025-09-21,Individual,Yes
+DON-0030,D-028,Education,1286,2025-10-04,Individual,Yes
+DON-0049,D-034,Education,322,2025-10-04,Individual,No
+DON-0010,D-005,Relief,921,2025-10-06,Individual,Yes
+DON-0086,D-035,Relief,3889,2025-10-08,Individual,Yes
+DON-0009,D-049,Relief,1995,2025-10-26,Individual,Yes
+DON-0133,D-048,Education,1482,2025-11-02,Individual,Yes
+DON-0103,D-053,Relief,7490,2025-11-06,Individual,No
+DON-0085,D-075,Relief,1069,2025-11-08,Individual,No
+DON-0115,D-020,Environment,42919,2025-11-10,Corporate,Yes
+DON-0056,D-022,Child Welfare,4325,2025-11-17,Individual,Yes
+DON-0025,D-007,Child Welfare,1438,2025-11-25,Corporate,Yes
+DON-0014,D-002,Child Welfare,2939,2025-11-27,Corporate,Yes
+DON-0042,D-075,Women Empowerment,403,2026-01-16,Individual,Yes
+DON-0129,D-042,Child Welfare,950,2026-01-19,Corporate,No
+DON-0131,D-029,Child Welfare,36045,2026-01-19,Individual,Yes
+DON-0120,D-039,Education,194,2026-02-06,Individual,No
+DON-0075,D-014,Women Empowerment,152,2026-02-07,Corporate,No
+DON-0053,D-038,Women Empowerment,3572,2026-02-15,Individual,Yes
+DON-0004,D-044,Relief,418,2026-02-17,Individual,Yes
+DON-0114,D-053,Education,8101,2026-02-19,Individual,No
+DON-0058,D-079,Education,1032,2026-02-25,Corporate,No
+DON-0117,D-020,Education,1061,2026-03-25,Corporate,Yes
+DON-0028,D-031,Health,932,2026-04-01,Corporate,Yes
+DON-0068,D-056,Environment,5186,2026-04-08,Individual,Yes
+DON-0084,D-063,Environment,1723,2026-04-08,Individual,Yes
+DON-0043,D-027,Child Welfare,611,2026-04-12,Corporate,Yes
+DON-0052,D-016,Child Welfare,1943,2026-04-16,Individual,No
+DON-0024,D-025,Education,298,2026-04-21,Individual,No
+DON-0109,D-020,Environment,4391,2026-04-30,Corporate,No
+DON-0092,D-073,Relief,274,2026-05-02,Individual,Yes
+DON-0065,D-053,Relief,1211,2026-05-10,Individual,No
+DON-0093,D-049,Environment,5627,2026-05-28,Individual,No
+DON-0123,D-002,Environment,1945,2026-06-23,Individual,No
+DON-0061,D-060,Child Welfare,1187,2026-06-25,Individual,No
+DON-0020,D-052,Child Welfare,5060,2026-07-13,Individual,Yes
+DON-0007,D-038,Education,1851,2026-07-17,Individual,No
+DON-0135,D-064,Education,299,2026-07-18,Individual,No
+DON-0078,D-054,Environment,316,2026-07-30,Individual,Yes
+DON-0105,D-015,Environment,6216,2026-08-04,Individual,No
+DON-0026,D-025,Women Empowerment,1018,2026-08-05,Individual,Yes
+DON-0079,D-067,Child Welfare,7046,2026-08-10,Individual,No
+DON-0013,D-021,Child Welfare,964,2026-08-16,Individual,No
+DON-0130,D-033,Environment,4418,2026-08-17,Individual,Yes
+DON-0095,D-023,Women Empowerment,253,2026-08-20,Individual,No
+DON-0143,D-017,Child Welfare,6310,2026-09-02,Individual,No
+DON-0112,D-076,Women Empowerment,1451,2026-09-18,Individual,No
+DON-0029,D-001,Environment,643,2026-09-23,Individual,Yes
+DON-0089,D-007,Women Empowerment,698,2026-10-02,Individual,Yes
+DON-0102,D-057,Relief,471,2026-10-04,Individual,Yes
+DON-0099,D-039,Child Welfare,924,2026-10-08,Individual,No
+DON-0081,D-032,Environment,1267,2026-10-09,Corporate,No
+DON-0126,D-051,Relief,6637,2026-10-14,Individual,No
+DON-0031,D-062,Women Empowerment,1982,2026-11-06,Individual,Yes
+DON-0110,D-032,Environment,1228,2026-11-06,Corporate,Yes
+DON-0087,D-024,Health,543,2026-12-10,Individual,No
